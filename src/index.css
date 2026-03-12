@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-green: #023020;
+  --color-primary-yellow: #FDD017;
+  --color-primary-cream: #F5F5EB;
+}
+
+@utility container {
+  margin-inline: auto;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--color-primary-cream);
+  color: var(--color-primary-green);
+  overflow-x: hidden;
+}
